@@ -1,0 +1,9 @@
+.agent/
+.alameda/
+.alameda.zip
+components/
+project/
+cartão de visita.pdf
+node_modules/
+.DS_Store
+*.zip
